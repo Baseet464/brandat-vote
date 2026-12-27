@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صوّت لأفضل براند في كامب العلامات 2026</title>
-<meta name="description" content="13 براند من النسختين 103 و104. اتفرّج على مشاريع الكامبرز وصوّت للي يستاهل، لحد 31 ديسمبر.">
+<meta name="description" content="13 براند من النسختين 103 و104. اتفرّج على مشاريع الكامبرز وصوّت للي يستاهل، لحد 2 يناير.">
 <meta name="theme-color" content="#000000">
-<meta property="og:type" content="website"><meta property="og:url" content="https://baseet464.github.io/brandat-vote/"><meta property="og:title" content="صوّت لأفضل براند في كامب العلامات 2026"><meta property="og:description" content="13 براند من النسختين 103 و104. اتفرّج على مشاريع الكامبرز وصوّت للي يستاهل، لحد 31 ديسمبر."><meta property="og:image" content="https://baseet464.github.io/brandat-vote/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ar_EG">
+<meta property="og:type" content="website"><meta property="og:url" content="https://baseet464.github.io/brandat-vote/"><meta property="og:title" content="صوّت لأفضل براند في كامب العلامات 2026"><meta property="og:description" content="13 براند من النسختين 103 و104. اتفرّج على مشاريع الكامبرز وصوّت للي يستاهل، لحد 2 يناير."><meta property="og:image" content="https://baseet464.github.io/brandat-vote/img/share-2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="img/icon.svg">
 <link rel="preload" href="fonts/Black.woff2" as="font" type="font/woff2" crossorigin>
@@ -62,7 +62,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <h1 class="h1" style="margin: 0; line-height: 1.25; font-weight: 900">صوّت لأفضل براند في كامب العلامات 2026</h1>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 48px">
 <p style="margin: 0; max-width: 700px; font-size: 20px; color: #C9C9C9">اتفرّج على مشاريع الكامبرز كاملة على Behance، وصوّت للي يستاهل.</p>
-<span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 500"><span class="ic i-clock" aria-hidden="true" style="width: 22px; height: 22px"></span><span id="until">التصويت لحد 31 ديسمبر، والنتيجة 1 يناير</span></span>
+<span style="display: inline-flex; align-items: center; gap: 12px; font-weight: 500"><span class="ic i-clock" aria-hidden="true" style="width: 22px; height: 22px"></span><span id="until">التصويت لحد 2 يناير، والنتيجة الحد 3 يناير</span></span>
 </div>
 </section>
 
@@ -298,7 +298,7 @@ mix('article',document.querySelector('.tile'));
 
 <script src="https://tally.so/widgets/embed.js" async></script>
 <script>
-const FORM='4ajJVB',CLOSE=Date.parse('2027-01-01T00:00:00+02:00');
+const FORM='4ajJVB',CLOSE=Date.parse('2027-01-03T00:00:00+02:00');
 const $=(i)=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ballot=$('ballot'),picks=$('picks');let first=true,done=false;
 function ballotFor(name){
@@ -313,7 +313,7 @@ addEventListener('message',(e)=>{
   if(e.origin!=='https://tally.so'||typeof e.data!=='string'||!e.data.includes('Tally.FormSubmitted'))return;
   done=true;picks.hidden=true;ballot.style.border='0';ballot.style.paddingTop='0';$('vote').scrollIntoView({behavior:calm?'auto':'smooth'});
 });
-function shut(){if(Date.now()<CLOSE||done)return;picks.hidden=true;ballot.querySelectorAll('iframe').forEach((f)=>f.remove());$('ask').hidden=false;$('ask').textContent='التصويت اتقفل، والنتيجة يوم 1 يناير 2027.';ballot.style.border='0';ballot.style.paddingTop='0';$('until').textContent='التصويت اتقفل، والنتيجة 1 يناير';}
+function shut(){if(Date.now()<CLOSE||done)return;picks.hidden=true;ballot.querySelectorAll('iframe').forEach((f)=>f.remove());$('ask').hidden=false;$('ask').textContent='التصويت اتقفل، والنتيجة يوم الحد 3 يناير 2027.';ballot.style.border='0';ballot.style.paddingTop='0';$('until').textContent='التصويت اتقفل، والنتيجة الحد 3 يناير';}
 shut();setInterval(shut,30000);
 const picked=picks.querySelector('input:checked');if(picked)picked.checked=false;
 const quiz={
