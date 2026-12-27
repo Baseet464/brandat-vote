@@ -187,6 +187,13 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <a class="cover tile" href="https://brandatcamp.com/?utm_source=vote&amp;utm_content=tile" target="_blank" rel="noopener" style="position: relative; align-self: start; box-sizing: border-box; overflow: hidden; padding: 26px 28px; border: 1px solid #333333; border-radius: 12px; text-decoration: none; color: #ffffff"><img src="img/dice.webp" alt=""><span style="position: relative; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 30px; line-height: 1.35; font-weight: 900">ورا كل مشروع<br>رحلة كاملة</span><span style="font-size: 18px; font-weight: 500; color: #C9C9C9">شوف الكامب ماشي إزاي</span></span></a>
 </div>
 </section>
+<script>
+/* ترتيب عشوائي جديد مع كل فتح للصفحة، ونفس الترتيب في المعرض وقايمة التصويت */
+var ORDER=[...document.querySelectorAll('article')].map((_,i)=>i);
+for(let i=ORDER.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ORDER[i],ORDER[j]]=[ORDER[j],ORDER[i]];}
+function mix(sel,end){const e=[...document.querySelectorAll(sel)];ORDER.forEach((i)=>end?e[0].parentNode.insertBefore(e[i],end):e[0].parentNode.append(e[i]));}
+mix('article',document.querySelector('.tile'));
+</script>
 
 
 <section id="vote" style="position: relative; background: #ffffff; color: #000000">
@@ -211,7 +218,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <label class="opt" style="position: relative; display: flex; align-items: center; gap: 14px; min-height: 72px; box-sizing: border-box; padding: 8px 8px 8px 14px; border: 1px solid #C4C4C4; border-radius: 12px; background: #ffffff; cursor: pointer"><img loading="lazy" src="img/enzi-s.webp" alt="" style="flex: none; width: 72px; height: 56px; object-fit: cover; border-radius: 8px"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; text-align: right; line-height: 1.4"><bdi style="font-size: 18px; font-weight: 700">ENZI</bdi><bdi style="font-size: 16px; color: #5A5A5A">Rana Yasser</bdi></span><span class="ck" style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #F02624; color: #ffffff; "><span class="ic i-check" aria-hidden="true" style="width: 20px; height: 20px"></span></span><input type="radio" name="project" value="ENZI"></label>
 <label class="opt" style="position: relative; display: flex; align-items: center; gap: 14px; min-height: 72px; box-sizing: border-box; padding: 8px 8px 8px 14px; border: 1px solid #C4C4C4; border-radius: 12px; background: #ffffff; cursor: pointer"><img loading="lazy" src="img/ram-s.webp" alt="" style="flex: none; width: 72px; height: 56px; object-fit: cover; border-radius: 8px"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; text-align: right; line-height: 1.4"><bdi style="font-size: 18px; font-weight: 700">RAM</bdi><bdi style="font-size: 16px; color: #5A5A5A">Ahmed Kamel أحمد كامل</bdi></span><span class="ck" style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #F02624; color: #ffffff; "><span class="ic i-check" aria-hidden="true" style="width: 20px; height: 20px"></span></span><input type="radio" name="project" value="RAM"></label>
 <label class="opt" style="position: relative; display: flex; align-items: center; gap: 14px; min-height: 72px; box-sizing: border-box; padding: 8px 8px 8px 14px; border: 1px solid #C4C4C4; border-radius: 12px; background: #ffffff; cursor: pointer"><img loading="lazy" src="img/proteinio-s.webp" alt="" style="flex: none; width: 72px; height: 56px; object-fit: cover; border-radius: 8px"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; text-align: right; line-height: 1.4"><bdi style="font-size: 18px; font-weight: 700">Proteinio</bdi><bdi style="font-size: 16px; color: #5A5A5A">Muhammad Tawfeeq</bdi></span><span class="ck" style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #F02624; color: #ffffff; "><span class="ic i-check" aria-hidden="true" style="width: 20px; height: 20px"></span></span><input type="radio" name="project" value="Proteinio"></label>
-</div></fieldset>
+</div></fieldset><script>mix('.opt');</script>
 <div id="ballot" style="padding-top: 28px; border-top: 1px solid #000000">
 <p id="ask" style="margin: 0; font-size: 20px; line-height: 1.6; font-weight: 500">اختار مشروع، وخانة الإيميل هتظهر هنا.</p>
 <noscript><p>التصويت محتاج جافاسكريبت شغّال في المتصفح.</p></noscript>
